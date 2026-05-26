@@ -1,0 +1,12 @@
+{
+  "name": "yield-aggregator-optimizer",
+  "version": "1.0.0",
+  "description": "Yield Aggregator Optimizer",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "jest --coverage"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
